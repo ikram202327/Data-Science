@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Web App</title>
+</head>
+
+
+<body> 
+    <header>
+        <nav>
+            <div class = 'logo'><img src = "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/033e782a-1d0d-491d-9731-d33eda4e1607.png" 
+                alt = "">Web Dev</div>
+        </nav>
+        <h1>Model Results</h1>
+        <p>This page shows the output of a machine learning model.</p>
+    </header>
+
+    <main>
+        <table>
+  <tr>
+    <th>Feature</th>
+    <th>Value</th>
+  </tr>
+  <tr>
+    <td>Age</td>
+    <td>29</td>
+  </tr>
+</table>
+    </main>
+
+    <footer>
+        <form action="/predict" method="post">
+            <label for="feature">Enter a value:</label>
+            <input type="text" name="feature" id="feature">
+            <button type="submit">Predict</button>
+        </form>
+    </footer>
+    
+</body>
+</html>

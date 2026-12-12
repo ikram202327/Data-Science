@@ -1,0 +1,1 @@
+alert("Hello PAPA, im javascript from script.js")
