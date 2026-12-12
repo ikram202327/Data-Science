@@ -1,0 +1,1 @@
+factorial = lambda x : x*factorial(x-1) if x > 0 else 1
